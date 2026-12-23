@@ -4,7 +4,7 @@
 
 The sitemap shows the proposed page hierarchy and how the pages are grouped. It does not describe the detailed steps users take within a process.
 
-## 2. Proposed sitemap
+## 2. Proposed system sitemap
 
 ```mermaid
 flowchart TD
